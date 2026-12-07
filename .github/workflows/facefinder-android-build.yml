@@ -38,3 +38,4 @@ jobs:
           name: FaceFinder-AI-debug-APK
           path: FaceFinderAndroid/app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+      
